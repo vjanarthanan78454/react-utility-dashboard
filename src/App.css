@@ -1,0 +1,106 @@
+/* Main Dashboard */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+.dashboard {
+  min-height: 100vh;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.dashboard > h1 {
+  font-size: 36px;
+  color: #1e3a8a;
+  margin-bottom: 12px;
+}
+
+.dashboard > p {
+  color: #64748b;
+  margin-bottom: 35px;
+  font-size: 17px;
+}
+
+/* Cards */
+.card {
+  background: white;
+  width: 100%;
+  max-width: 500px;
+  margin: 25px auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.card h2 {
+  color: #1e40af;
+  margin-bottom: 20px;
+  font-size: 25px;
+}
+
+.card h1 {
+  font-size: 45px;
+  color: #0f172a;
+  margin-bottom: 20px;
+}
+
+/* Buttons */
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  margin: 7px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #1e40af;
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+/* Messages */
+.card p {
+  color: #dc2626;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .dashboard {
+    padding: 30px 15px;
+  }
+
+  .dashboard > h1 {
+    font-size: 27px;
+  }
+
+  .card {
+    padding: 22px 15px;
+  }
+
+  .card h1 {
+    font-size: 35px;
+  }
+
+  button {
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+}
